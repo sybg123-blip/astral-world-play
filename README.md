@@ -2,7 +2,7 @@
 
 턴제 덱빌딩 로그라이크 《Astral World》의 웹(WebGL) 빌드입니다. 브라우저에서 바로 플레이할 수 있습니다.
 
-- **플레이**: 이 저장소의 GitHub Pages 주소 (`https://<GitHub 아이디>.github.io/astral-world-play/`)
+- **플레이**: https://sybg123-blip.github.io/astral-world-play/
 - **엔진**: Unity 6 (6000.4) · PC 브라우저(크롬·엣지 권장) · 마우스 조작
 - **상태**: 개인 개발 진행 중인 프로토타입 (1인 플레이, 전사 캐릭터)
 
